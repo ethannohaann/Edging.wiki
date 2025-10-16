@@ -1,0 +1,10 @@
+[Edging](https://texasgardenmaterials.com/product-category/landscape-materials/edging/) is the process of creating obvious, defined borders between various aspects of your yard, such as the lawn and flower beds, walks, driveways, or garden sections. We offer a range of natural stone landscape edging installation options. We install quality garden edging for both commercial and residential sites. Chopped stone edging is available in a variety of stone types, hues, and layers. Adding double-layer stone edging to your landscaping will undoubtedly improve its curb appeal. We serve Houston and its surrounding communities, which include Richmond, Rosenberg, Sugar Land, Katy, Memorial, Bellaire, and more.
+
+We take great delight in installing expert custom-chopped stone landscape edging. Each garden edging is installed according to your landscape design specifications. Garden edging stones come in either single or double layers. The landscape edging installation package covers the procurement, delivery, and professional installation of natural crushed stone. Any adjustments or variations from the above requirements that incur extra costs may result in an additional service charge. Anything added will be done only with a formal change order. Furthermore, the cost will rise above the forecast. All elements are subject to accidents or delays beyond our control. Finally, the standard price excludes material price increases.
+
+Customers may purchase materials needed for landscape edging DIY projects. Indeed, landscape supply delivery is available throughout Houston, Heights, Piney Point Village, Bunker Hill, River Oaks, Meyerland, Bellaire, Katy, Sugar Land, Richmond, TX, and surrounding areas. Furthermore, we offer professional landscape edging installation. There are several flower bed edging options that will add value to your property and make it pop. Edging comes in various colors, shapes, sizes, textures, and materials. Indeed, our team will help you decide on the best type of landscape edging product for your property's landscaping design.
+
+![Edging](https://github.com/user-attachments/assets/cf1720f3-012e-4b97-ad56-163c2197a025)
+
+
+
